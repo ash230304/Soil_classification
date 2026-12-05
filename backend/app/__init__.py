@@ -1,0 +1,1 @@
+"""SoilSense FastAPI application package."""
